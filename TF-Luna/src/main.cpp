@@ -1,3 +1,13 @@
+/*
+ * How Fast TF-Luna test
+ * Calico Rose
+ * January 21, 2026
+ * References: https://www.waveshare.com/wiki/TF-Luna_LiDAR_Range_Sensor#Software_Debug_2
+ * https://blog.adafruit.com/2021/06/03/pin-reference-adafruit-itsybitsy-m0-express-prettypins/
+ * https://www.waveshare.com/tf-luna-lidar-range-sensor.htm?srsltid=AfmBOopZq8g_zKB_KFVr6SkKxpW9J4eDo0lGQ0tNCS3qsZAWhTop3d2R
+ * https://www.dfrobot.com/product-1995.html?gad_source=1&gad_campaignid=22392107167&gbraid=0AAAAADucPlDx58DUMvlpkappyRZeQcOAg&gclid=Cj0KCQiAgP_JBhD-ARIsANpEMxyFPD-jvPXWSa6gzRWfT-Zi5_2Fs3mEKQgYpnWMkPugW3hsbItHSdIaAjBPEALw_wcB
+ */
+
 #include <Arduino.h>
 
 #include <Wire.h>
