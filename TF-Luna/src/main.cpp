@@ -52,10 +52,11 @@ void loop()
     temperature = data[6] + data[7] * 256; // Chip temperature
     Serial.print("Distance: ");
     Serial.print(distance);
-    Serial.print(" cm, strength: ");
-    Serial.print(strength);
-    Serial.print(", temperature: ");
-    Serial.println(temperature / 8.0 - 256.0);
+    Serial.println(" cm");
+    // Serial.print(" cm, strength: ");
+    // Serial.print(strength);
+    // Serial.print(", temperature: ");
+    // Serial.println(temperature / 8.0 - 256.0);
   }
 
   delay(10);
